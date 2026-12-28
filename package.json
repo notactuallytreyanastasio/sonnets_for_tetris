@@ -1,0 +1,29 @@
+{
+  "name": "sonnets-for-tetris",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "tetris": "npm run build --silent && node dist/tetris/cli.js",
+    "benchmark": "npm run build --silent && node dist/tetris/benchmark-cli.js",
+    "counter:build": "npm run build --silent && node dist/tetris/counter-cli.js build",
+    "counter:verify": "npm run build --silent && node dist/tetris/counter-cli.js verify",
+    "heights:verify": "npm run build --silent && node dist/tetris/features-cli.js heights verify",
+    "evaluator:verify": "npm run build --silent && node dist/tetris/features-cli.js evaluator verify",
+    "performance:verify": "npm run build --silent && node dist/tetris/performance-cli.js",
+    "test": "npm run build --silent && node --test dist/tetris/test/*.test.js daughter/test.mjs",
+    "duet": "npm run build --silent && node dist/tetris/duet-cli.js",
+    "duet:verify": "npm run build --silent && node dist/tetris/duet-verify-cli.js",
+    "live": "npm run build --silent && node dist/tetris/live-cli.js",
+    "package": "npm run build --silent && node dist/tetris/package-cli.js"
+  },
+  "devDependencies": {
+    "@types/node": "22.10.2",
+    "typescript": "5.9.3"
+  }
+}

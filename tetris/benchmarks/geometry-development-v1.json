@@ -1,0 +1,4509 @@
+{
+  "version": 1,
+  "ruleset": "simple-10x20-v1",
+  "reachability": "bfs-no-clock-v1",
+  "config": {
+    "seeds": [
+      0
+    ],
+    "pieceLimit": 200,
+    "policySeed": 0,
+    "trace": true
+  },
+  "policies": [
+    {
+      "name": "random",
+      "description": "Uniform seeded selection among unique reachable placements",
+      "games": [
+        {
+          "seed": 0,
+          "policySeed": 0,
+          "pieces": 20,
+          "lines": 0,
+          "score": 323,
+          "actions": 84,
+          "candidates": 504,
+          "enumerationMs": 21.433292999999964,
+          "selectionMs": 0.0759999999999792,
+          "elapsedMs": 21.803208000000012,
+          "trace": [
+            {
+              "placementId": "S:173,183,184,194",
+              "actions": [
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "T:154,163,164,165",
+              "actions": [
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "Z:134,143,144,153",
+              "actions": [
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "J:121,131,132,133",
+              "actions": [
+                "left",
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "L:155,156,166,176",
+              "actions": [
+                "right",
+                "right",
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "I:146,147,148,149",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "O:101,102,111,112",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "O:81,82,91,92",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "J:72,73,74,84",
+              "actions": [
+                "left",
+                "rotate-cw",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "I:41,51,61,71",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "L:64,65,75,85",
+              "actions": [
+                "right",
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "T:34,43,44,54",
+              "actions": [
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "S:103,113,114,124",
+              "actions": [
+                "right",
+                "right",
+                "rotate-cw",
+                "soft-drop",
+                "soft-drop",
+                "soft-drop",
+                "soft-drop",
+                "soft-drop",
+                "soft-drop",
+                "soft-drop",
+                "rotate-cw",
+                "soft-drop",
+                "left",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "Z:36,45,46,55",
+              "actions": [
+                "right",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "I:106,116,126,136",
+              "actions": [
+                "soft-drop",
+                "rotate-cw",
+                "soft-drop",
+                "soft-drop",
+                "soft-drop",
+                "soft-drop",
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "O:127,128,137,138",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "Z:99,108,109,118",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "right",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "J:7,17,26,27",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "S:22,23,31,32",
+              "actions": [
+                "left",
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "T:3,12,13,14",
+              "actions": [
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            }
+          ],
+          "endReason": "top-out",
+          "finalState": {
+            "version": 1,
+            "board": [
+              136,
+              156,
+              204,
+              86,
+              122,
+              50,
+              50,
+              62,
+              54,
+              518,
+              846,
+              350,
+              466,
+              478,
+              984,
+              120,
+              120,
+              72,
+              24,
+              16
+            ],
+            "source": {
+              "rng": 1007906552,
+              "queue": [
+                "Z",
+                "T",
+                "J",
+                "L",
+                "O",
+                "I",
+                "S"
+              ]
+            },
+            "score": 323,
+            "lines": 0,
+            "piecesLocked": 20,
+            "phase": "game-over",
+            "active": null,
+            "reason": "blocked-spawn"
+          }
+        }
+      ],
+      "summary": {
+        "games": 1,
+        "topOuts": 1,
+        "cappedGames": 0,
+        "meanLines": 0,
+        "medianLines": 0,
+        "meanPieces": 20,
+        "meanScore": 323,
+        "meanCandidates": 25.2,
+        "meanEnumerationMs": 1.0716646499999982,
+        "meanSelectionMs": 0.0037999999999989596
+      }
+    },
+    {
+      "name": "heuristic",
+      "description": "Untuned one-piece evaluator: +8 lines -0.5 height -4 holes -0.3 bumpiness; avoid top-out",
+      "games": [
+        {
+          "seed": 0,
+          "policySeed": 0,
+          "pieces": 200,
+          "lines": 78,
+          "score": 46717,
+          "actions": 841,
+          "candidates": 4622,
+          "enumerationMs": 226.92837400000008,
+          "selectionMs": 5.206668000000093,
+          "elapsedMs": 233.5605,
+          "trace": [
+            {
+              "placementId": "S:188,189,197,198",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "T:185,194,195,196",
+              "actions": [
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "Z:175,176,186,187",
+              "actions": [
+                "right",
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "J:167,177,178,179",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "L:183,191,192,193",
+              "actions": [
+                "left",
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "I:154,164,174,184",
+              "actions": [
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "O:155,156,165,166",
+              "actions": [
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "O:158,159,168,169",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "J:170,180,181,182",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "I:170,171,172,173",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "L:173,181,182,183",
+              "actions": [
+                "left",
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "T:176,177,178,187",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "rotate-cw",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "S:165,166,174,175",
+              "actions": [
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "Z:154,163,164,173",
+              "actions": [
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "I:152,162,172,182",
+              "actions": [
+                "left",
+                "left",
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "O:170,171,180,181",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "Z:154,155,165,166",
+              "actions": [
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "J:177,178,179,189",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "right",
+                "rotate-cw",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "S:152,162,163,173",
+              "actions": [
+                "left",
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "T:170,180,181,190",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "rotate-cw",
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "L:178,179,189,199",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "right",
+                "rotate-ccw",
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "Z:162,163,173,174",
+              "actions": [
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "T:171,180,181,191",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "J:167,177,186,187",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "L:165,175,185,186",
+              "actions": [
+                "right",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "O:152,153,162,163",
+              "actions": [
+                "left",
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "I:144,154,164,174",
+              "actions": [
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "S:133,134,142,143",
+              "actions": [
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "Z:161,170,171,180",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "I:168,178,188,198",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "S:145,155,156,166",
+              "actions": [
+                "right",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "O:113,114,123,124",
+              "actions": [
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "T:140,150,151,160",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "rotate-cw",
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "L:157,158,159,167",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "right",
+                "rotate-cw",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "J:157,158,159,169",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "right",
+                "rotate-cw",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "Z:142,151,152,161",
+              "actions": [
+                "left",
+                "left",
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "T:155,156,157,166",
+              "actions": [
+                "right",
+                "right",
+                "rotate-cw",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "L:168,169,179,189",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "right",
+                "rotate-ccw",
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "I:140,150,160,170",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "rotate-ccw",
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "O:168,169,178,179",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "S:165,175,176,186",
+              "actions": [
+                "right",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "J:164,165,166,176",
+              "actions": [
+                "right",
+                "rotate-cw",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "S:162,163,171,172",
+              "actions": [
+                "left",
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "Z:158,167,168,177",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "L:160,161,171,181",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "J:150,151,152,162",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "rotate-cw",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "I:149,159,169,179",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "rotate-cw",
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "O:163,164,173,174",
+              "actions": [
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "T:166,175,176,177",
+              "actions": [
+                "right",
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "I:167,177,187,197",
+              "actions": [
+                "right",
+                "right",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 2
+            },
+            {
+              "placementId": "T:184,185,186,195",
+              "actions": [
+                "right",
+                "rotate-cw",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "O:172,173,182,183",
+              "actions": [
+                "left",
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "J:178,179,188,198",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "right",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "L:170,180,190,191",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "rotate-cw",
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "Z:172,181,182,191",
+              "actions": [
+                "left",
+                "left",
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "S:173,183,184,194",
+              "actions": [
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "Z:152,161,162,171",
+              "actions": [
+                "left",
+                "left",
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "S:153,163,164,174",
+              "actions": [
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "I:165,175,185,195",
+              "actions": [
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "J:177,187,196,197",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "O:188,189,198,199",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "L:151,152,153,161",
+              "actions": [
+                "left",
+                "left",
+                "rotate-cw",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "T:168,177,178,179",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "O:154,155,164,165",
+              "actions": [
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "Z:148,157,158,167",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "S:134,135,143,144",
+              "actions": [
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "I:166,176,186,196",
+              "actions": [
+                "right",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "J:136,146,155,156",
+              "actions": [
+                "right",
+                "right",
+                "soft-drop",
+                "soft-drop",
+                "soft-drop",
+                "soft-drop",
+                "soft-drop",
+                "soft-drop",
+                "soft-drop",
+                "soft-drop",
+                "soft-drop",
+                "soft-drop",
+                "soft-drop",
+                "soft-drop",
+                "rotate-ccw",
+                "soft-drop",
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "T:137,147,148,157",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "L:133,134,135,143",
+              "actions": [
+                "rotate-cw",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "S:117,127,128,138",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "J:132,142,151,152",
+              "actions": [
+                "left",
+                "left",
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "T:115,124,125,126",
+              "actions": [
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "L:102,112,122,123",
+              "actions": [
+                "left",
+                "left",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "O:103,104,113,114",
+              "actions": [
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "Z:97,106,107,116",
+              "actions": [
+                "right",
+                "right",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "I:160,170,180,190",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "rotate-ccw",
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 2
+            },
+            {
+              "placementId": "Z:151,160,161,170",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "L:104,112,113,114",
+              "actions": [
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "T:105,115,116,125",
+              "actions": [
+                "right",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "O:92,93,102,103",
+              "actions": [
+                "left",
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "I:169,179,189,199",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "rotate-cw",
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 3
+            },
+            {
+              "placementId": "J:124,125,126,136",
+              "actions": [
+                "right",
+                "rotate-cw",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "S:158,168,169,179",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "right",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "T:151,160,161,171",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "L:126,127,137,147",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "S:148,158,159,169",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "right",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "Z:141,150,151,160",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 2
+            },
+            {
+              "placementId": "O:134,135,144,145",
+              "actions": [
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "I:150,160,170,180",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "rotate-ccw",
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "J:133,134,143,153",
+              "actions": [
+                "left",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "L:168,169,179,189",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "right",
+                "rotate-ccw",
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 2
+            },
+            {
+              "placementId": "O:168,169,178,179",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "I:151,161,171,181",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "S:167,168,176,177",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "T:149,158,159,169",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "right",
+                "rotate-ccw",
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "Z:154,155,165,166",
+              "actions": [
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "J:144,145,146,156",
+              "actions": [
+                "right",
+                "rotate-cw",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "S:138,139,147,148",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "I:152,162,172,182",
+              "actions": [
+                "left",
+                "left",
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "Z:141,150,151,160",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "T:143,152,153,163",
+              "actions": [
+                "left",
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "L:140,141,142,150",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "rotate-cw",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "O:144,145,154,155",
+              "actions": [
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "J:147,148,157,167",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "T:139,148,149,159",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "right",
+                "rotate-ccw",
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "L:145,146,156,166",
+              "actions": [
+                "right",
+                "right",
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "Z:151,160,161,170",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "I:130,140,150,160",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "rotate-ccw",
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "J:153,163,172,173",
+              "actions": [
+                "left",
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "S:151,161,162,172",
+              "actions": [
+                "left",
+                "left",
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "O:142,143,152,153",
+              "actions": [
+                "left",
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "L:164,165,166,174",
+              "actions": [
+                "right",
+                "rotate-cw",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "I:147,157,167,177",
+              "actions": [
+                "right",
+                "right",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "J:158,159,168,178",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "right",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "T:150,151,152,161",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "rotate-cw",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "S:132,142,143,153",
+              "actions": [
+                "left",
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "O:130,131,140,141",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "Z:164,165,175,176",
+              "actions": [
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "L:156,157,158,166",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "rotate-cw",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "O:120,121,130,131",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "I:144,154,164,174",
+              "actions": [
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "Z:146,155,156,165",
+              "actions": [
+                "right",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "J:157,158,159,169",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "right",
+                "rotate-cw",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 2
+            },
+            {
+              "placementId": "T:159,168,169,179",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "right",
+                "rotate-ccw",
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "S:152,162,163,173",
+              "actions": [
+                "left",
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "L:132,140,141,142",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "Z:158,167,168,177",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "O:120,121,130,131",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "T:164,165,166,175",
+              "actions": [
+                "right",
+                "rotate-cw",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 2
+            },
+            {
+              "placementId": "I:173,174,175,176",
+              "actions": [
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "S:156,166,167,177",
+              "actions": [
+                "right",
+                "right",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "J:153,163,164,165",
+              "actions": [
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "O:158,159,168,169",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "S:155,156,164,165",
+              "actions": [
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "T:147,157,158,167",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "L:158,159,169,179",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "right",
+                "rotate-ccw",
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "Z:161,162,172,173",
+              "actions": [
+                "left",
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "I:144,154,164,174",
+              "actions": [
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "J:160,161,170,180",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "rotate-cw",
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "O:150,151,160,161",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "I:166,176,186,196",
+              "actions": [
+                "right",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "Z:177,178,188,189",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "T:173,182,183,193",
+              "actions": [
+                "left",
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "S:158,168,169,179",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "right",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "L:162,163,164,172",
+              "actions": [
+                "left",
+                "rotate-cw",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "J:165,166,175,185",
+              "actions": [
+                "right",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "I:157,167,177,187",
+              "actions": [
+                "right",
+                "right",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 2
+            },
+            {
+              "placementId": "J:183,184,185,195",
+              "actions": [
+                "rotate-cw",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "Z:173,182,183,192",
+              "actions": [
+                "left",
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "T:179,188,189,199",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "right",
+                "rotate-ccw",
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "O:180,181,190,191",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "S:175,185,186,196",
+              "actions": [
+                "right",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "L:173,174,184,194",
+              "actions": [
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "S:188,189,197,198",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "Z:177,186,187,196",
+              "actions": [
+                "right",
+                "right",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "T:181,190,191,192",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "I:160,170,180,190",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "rotate-ccw",
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "L:182,183,184,192",
+              "actions": [
+                "left",
+                "rotate-cw",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "O:178,179,188,189",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "J:175,176,185,195",
+              "actions": [
+                "right",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "J:175,176,177,187",
+              "actions": [
+                "right",
+                "right",
+                "rotate-cw",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "O:173,174,183,184",
+              "actions": [
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "Z:172,181,182,191",
+              "actions": [
+                "left",
+                "left",
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "I:173,174,175,176",
+              "actions": [
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "S:160,170,171,181",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "T:161,162,163,172",
+              "actions": [
+                "left",
+                "left",
+                "rotate-cw",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "L:168,178,188,189",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "right",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "S:166,176,177,187",
+              "actions": [
+                "right",
+                "right",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "O:164,165,174,175",
+              "actions": [
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "I:159,169,179,189",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "rotate-cw",
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 2
+            },
+            {
+              "placementId": "Z:176,177,187,188",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "T:167,168,169,178",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "right",
+                "rotate-cw",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "L:173,174,175,183",
+              "actions": [
+                "rotate-cw",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "J:170,171,172,182",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "rotate-cw",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "Z:162,171,172,181",
+              "actions": [
+                "left",
+                "left",
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "T:164,173,174,175",
+              "actions": [
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "L:166,167,168,176",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "rotate-cw",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "S:144,154,155,165",
+              "actions": [
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "J:160,161,170,180",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "rotate-cw",
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 2
+            },
+            {
+              "placementId": "O:166,167,176,177",
+              "actions": [
+                "right",
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "I:153,163,173,183",
+              "actions": [
+                "left",
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "J:160,170,171,172",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "L:158,168,178,179",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "right",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "O:161,162,171,172",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "S:154,164,165,175",
+              "actions": [
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "Z:155,156,166,167",
+              "actions": [
+                "right",
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "I:159,169,179,189",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "rotate-cw",
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 2
+            },
+            {
+              "placementId": "T:160,170,171,180",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "rotate-cw",
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "I:130,140,150,160",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "rotate-ccw",
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "T:162,171,172,182",
+              "actions": [
+                "left",
+                "left",
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "S:178,179,187,188",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "O:166,167,176,177",
+              "actions": [
+                "right",
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "L:173,174,175,183",
+              "actions": [
+                "rotate-cw",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 2
+            },
+            {
+              "placementId": "Z:162,171,172,181",
+              "actions": [
+                "left",
+                "left",
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "J:173,183,184,185",
+              "actions": [
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "I:174,175,176,177",
+              "actions": [
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "J:169,179,188,189",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "right",
+                "rotate-ccw",
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "S:167,177,178,188",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "Z:162,171,172,181",
+              "actions": [
+                "left",
+                "left",
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            }
+          ],
+          "endReason": "piece-limit",
+          "finalState": {
+            "version": 1,
+            "board": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              4,
+              135,
+              903,
+              959
+            ],
+            "source": {
+              "rng": 864871558,
+              "queue": [
+                "T",
+                "O"
+              ]
+            },
+            "score": 46717,
+            "lines": 78,
+            "piecesLocked": 200,
+            "phase": "playing",
+            "active": {
+              "kind": "L",
+              "rotation": 0,
+              "x": 3,
+              "y": 0
+            }
+          }
+        }
+      ],
+      "summary": {
+        "games": 1,
+        "topOuts": 0,
+        "cappedGames": 1,
+        "meanLines": 78,
+        "medianLines": 78,
+        "meanPieces": 200,
+        "meanScore": 46717,
+        "meanCandidates": 23.11,
+        "meanEnumerationMs": 1.1346418700000003,
+        "meanSelectionMs": 0.026033340000000463
+      }
+    },
+    {
+      "name": "daughter-geometry-v1",
+      "description": "Hand-compiled geometry evaluator in Daughter weights; raw model margins; shared token prefixes; no training",
+      "provenance": {
+        "weightsSha256": "dd5ee5f043f4f0333328babe58ab16ebea9e1783f33a6cc509066742ca23ca9b",
+        "originalSha256": "c5eec640fe2d67322d0d941c1519bc04d019a273829678097e3fc5f20a696142",
+        "inferenceSha256": "4227405d6e21f3aaa8f99003f6d5ad4eca8a7233937f2b0d31dd586c64cfa72f",
+        "metadataSha256": "fcde5b42bdcec843b03cc4c2433e658eec12b38cb90418185f98772c1ff6b4c7",
+        "codec": "half-row-v1",
+        "readout": "scaled-geometry-margin-v1",
+        "candidateTokens": 44,
+        "tieBreak": "first-enumerated",
+        "cache": "per-decision-token-prefix-trie-v1",
+        "runtime": "v22.14.0"
+      },
+      "games": [
+        {
+          "seed": 0,
+          "policySeed": 0,
+          "pieces": 200,
+          "lines": 75,
+          "score": 42798,
+          "actions": 811,
+          "candidates": 4621,
+          "enumerationMs": 231.46212699999052,
+          "selectionMs": 33553.231414999995,
+          "elapsedMs": 33789.771499999995,
+          "trace": [
+            {
+              "placementId": "S:188,189,197,198",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "T:185,194,195,196",
+              "actions": [
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "Z:175,176,186,187",
+              "actions": [
+                "right",
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "J:167,177,178,179",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "L:183,191,192,193",
+              "actions": [
+                "left",
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "I:160,170,180,190",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "rotate-ccw",
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "O:171,172,181,182",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "O:163,164,173,174",
+              "actions": [
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "J:159,169,178,179",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "right",
+                "rotate-ccw",
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "I:138,148,158,168",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "L:128,129,139,149",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "right",
+                "rotate-ccw",
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "T:156,166,167,176",
+              "actions": [
+                "right",
+                "right",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "S:154,164,165,175",
+              "actions": [
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "Z:160,161,171,172",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "I:137,147,157,167",
+              "actions": [
+                "right",
+                "right",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "O:162,163,172,173",
+              "actions": [
+                "left",
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "Z:156,165,166,175",
+              "actions": [
+                "right",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "J:151,161,170,171",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "S:163,173,174,184",
+              "actions": [
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "T:155,165,166,175",
+              "actions": [
+                "right",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "L:161,162,172,182",
+              "actions": [
+                "left",
+                "left",
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "Z:145,146,156,157",
+              "actions": [
+                "right",
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "T:154,163,164,174",
+              "actions": [
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "J:150,151,160,170",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "rotate-cw",
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 2
+            },
+            {
+              "placementId": "L:152,162,172,173",
+              "actions": [
+                "left",
+                "left",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "O:168,169,178,179",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "I:150,160,170,180",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "rotate-ccw",
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "S:174,175,183,184",
+              "actions": [
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "Z:154,163,164,173",
+              "actions": [
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "I:151,161,171,181",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "S:166,176,177,187",
+              "actions": [
+                "right",
+                "right",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "O:178,179,188,189",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "T:162,172,173,182",
+              "actions": [
+                "left",
+                "left",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "L:177,178,179,187",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "right",
+                "rotate-cw",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "J:165,166,175,185",
+              "actions": [
+                "right",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "Z:162,163,173,174",
+              "actions": [
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "T:160,170,171,180",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "rotate-cw",
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "L:169,177,178,179",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "I:156,166,176,186",
+              "actions": [
+                "right",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "O:174,175,184,185",
+              "actions": [
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "S:178,179,187,188",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "J:161,162,171,181",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "S:165,166,174,175",
+              "actions": [
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "Z:168,177,178,187",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "L:162,163,173,183",
+              "actions": [
+                "left",
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "J:160,161,170,180",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "rotate-cw",
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "I:149,159,169,179",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "rotate-cw",
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "O:150,151,160,161",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "T:166,167,168,177",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "rotate-cw",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "I:144,154,164,174",
+              "actions": [
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "T:162,172,173,182",
+              "actions": [
+                "left",
+                "left",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "O:167,168,177,178",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "J:165,166,175,185",
+              "actions": [
+                "right",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "L:162,170,171,172",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "Z:142,151,152,161",
+              "actions": [
+                "left",
+                "left",
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "S:158,168,169,179",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "right",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "Z:154,163,164,173",
+              "actions": [
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "S:165,175,176,186",
+              "actions": [
+                "right",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "I:140,150,160,170",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "rotate-ccw",
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "J:157,158,167,177",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "O:154,155,164,165",
+              "actions": [
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "L:140,141,151,161",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "T:146,156,157,166",
+              "actions": [
+                "right",
+                "right",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "O:134,135,144,145",
+              "actions": [
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "Z:136,137,147,148",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "S:117,127,128,138",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "I:153,163,173,183",
+              "actions": [
+                "left",
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "J:124,134,135,136",
+              "actions": [
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "T:142,152,153,162",
+              "actions": [
+                "left",
+                "left",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "L:120,130,140,141",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "rotate-cw",
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "S:116,117,125,126",
+              "actions": [
+                "right",
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "J:131,132,133,143",
+              "actions": [
+                "left",
+                "left",
+                "rotate-cw",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "T:112,121,122,123",
+              "actions": [
+                "left",
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "L:128,129,139,149",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "right",
+                "rotate-ccw",
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 3
+            },
+            {
+              "placementId": "O:130,131,140,141",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "Z:132,133,143,144",
+              "actions": [
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "I:169,179,189,199",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "rotate-cw",
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 2
+            },
+            {
+              "placementId": "Z:146,155,156,165",
+              "actions": [
+                "right",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "L:148,158,168,169",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "right",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "T:153,154,155,164",
+              "actions": [
+                "rotate-cw",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "O:140,141,150,151",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "I:149,159,169,179",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "rotate-cw",
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "J:157,158,167,177",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "S:156,157,165,166",
+              "actions": [
+                "right",
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "T:153,162,163,164",
+              "actions": [
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "L:151,152,162,172",
+              "actions": [
+                "left",
+                "left",
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "S:165,166,174,175",
+              "actions": [
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "Z:169,178,179,188",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "right",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "O:167,168,177,178",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "I:150,160,170,180",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "rotate-ccw",
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "J:154,164,173,174",
+              "actions": [
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "L:171,172,173,181",
+              "actions": [
+                "left",
+                "left",
+                "rotate-cw",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "O:162,163,172,173",
+              "actions": [
+                "left",
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "I:166,176,186,196",
+              "actions": [
+                "right",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "S:160,170,171,181",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "T:179,188,189,199",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "right",
+                "rotate-ccw",
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "Z:168,177,178,187",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "J:165,166,175,185",
+              "actions": [
+                "right",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "S:163,173,174,184",
+              "actions": [
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "I:159,169,179,189",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "rotate-cw",
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "Z:168,177,178,187",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "T:165,174,175,176",
+              "actions": [
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "L:161,171,181,182",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "O:166,167,176,177",
+              "actions": [
+                "right",
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "J:160,161,170,180",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "rotate-cw",
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "T:162,172,173,182",
+              "actions": [
+                "left",
+                "left",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "L:163,164,174,184",
+              "actions": [
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "Z:169,178,179,188",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "right",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "I:165,175,185,195",
+              "actions": [
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "J:170,180,181,182",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "S:177,178,186,187",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "O:171,172,181,182",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "L:160,161,162,170",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "rotate-cw",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "I:163,173,183,193",
+              "actions": [
+                "left",
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "J:150,160,161,162",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "T:174,184,185,194",
+              "actions": [
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "S:130,140,141,151",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "O:153,154,163,164",
+              "actions": [
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "Z:177,186,187,196",
+              "actions": [
+                "right",
+                "right",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "L:178,188,198,199",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "right",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "O:185,186,195,196",
+              "actions": [
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "I:169,179,189,199",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "rotate-cw",
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "Z:178,187,188,197",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "J:176,186,195,196",
+              "actions": [
+                "right",
+                "right",
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "T:172,182,183,192",
+              "actions": [
+                "left",
+                "left",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "S:160,170,171,181",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "L:187,188,189,197",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "right",
+                "rotate-cw",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "Z:183,184,194,195",
+              "actions": [
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "O:172,173,182,183",
+              "actions": [
+                "left",
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "T:184,185,186,195",
+              "actions": [
+                "right",
+                "rotate-cw",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "I:169,179,189,199",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "rotate-cw",
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "S:160,170,171,181",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "J:178,188,197,198",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "right",
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "O:186,187,196,197",
+              "actions": [
+                "right",
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "S:168,169,177,178",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "T:162,171,172,182",
+              "actions": [
+                "left",
+                "left",
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "L:174,184,194,195",
+              "actions": [
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "Z:176,185,186,195",
+              "actions": [
+                "right",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "I:163,173,183,193",
+              "actions": [
+                "left",
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 2
+            },
+            {
+              "placementId": "J:175,185,194,195",
+              "actions": [
+                "right",
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "O:180,181,190,191",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "I:167,177,187,197",
+              "actions": [
+                "right",
+                "right",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "Z:173,182,183,192",
+              "actions": [
+                "left",
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "T:161,171,172,181",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "S:141,151,152,162",
+              "actions": [
+                "left",
+                "left",
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "L:175,176,186,196",
+              "actions": [
+                "right",
+                "right",
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "J:179,189,198,199",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "right",
+                "rotate-ccw",
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "I:164,174,184,194",
+              "actions": [
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "J:178,179,188,198",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "right",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "Z:154,163,164,173",
+              "actions": [
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "T:166,175,176,177",
+              "actions": [
+                "right",
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "O:142,143,152,153",
+              "actions": [
+                "left",
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "S:123,133,134,144",
+              "actions": [
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "L:159,167,168,169",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "S:148,149,157,158",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "Z:146,155,156,165",
+              "actions": [
+                "right",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "T:125,135,136,145",
+              "actions": [
+                "right",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "I:160,170,180,190",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "rotate-ccw",
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 4
+            },
+            {
+              "placementId": "L:177,178,179,187",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "right",
+                "rotate-cw",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "O:170,171,180,181",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "J:162,163,172,182",
+              "actions": [
+                "left",
+                "left",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "J:170,171,180,190",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "rotate-cw",
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "O:186,187,196,197",
+              "actions": [
+                "right",
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "Z:175,184,185,194",
+              "actions": [
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "I:171,172,173,174",
+              "actions": [
+                "left",
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "S:178,188,189,199",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "right",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "T:160,170,171,180",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "rotate-cw",
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "L:164,172,173,174",
+              "actions": [
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "S:165,175,176,186",
+              "actions": [
+                "right",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "O:151,152,161,162",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "I:133,143,153,163",
+              "actions": [
+                "left",
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "Z:168,177,178,187",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "T:130,140,141,150",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "rotate-cw",
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "L:158,159,169,179",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "right",
+                "rotate-ccw",
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "J:157,167,176,177",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "Z:157,158,168,169",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "T:165,174,175,176",
+              "actions": [
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "L:153,154,164,174",
+              "actions": [
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "S:155,165,166,176",
+              "actions": [
+                "right",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "J:157,158,159,169",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "right",
+                "rotate-cw",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "O:151,152,161,162",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "I:152,153,154,155",
+              "actions": [
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "J:147,157,158,159",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "L:145,146,156,166",
+              "actions": [
+                "right",
+                "right",
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "O:140,141,150,151",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "S:144,145,153,154",
+              "actions": [
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "Z:133,142,143,152",
+              "actions": [
+                "left",
+                "rotate-ccw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "I:110,120,130,140",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "rotate-ccw",
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "T:121,131,132,141",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "I:146,147,148,149",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "T:135,144,145,146",
+              "actions": [
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "S:126,136,137,147",
+              "actions": [
+                "right",
+                "right",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "O:148,149,158,159",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 2
+            },
+            {
+              "placementId": "L:144,152,153,154",
+              "actions": [
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "Z:147,148,158,159",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "J:141,151,152,153",
+              "actions": [
+                "left",
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "I:110,120,130,140",
+              "actions": [
+                "left",
+                "left",
+                "left",
+                "rotate-ccw",
+                "left",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "J:143,144,145,155",
+              "actions": [
+                "rotate-cw",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            },
+            {
+              "placementId": "S:138,148,149,159",
+              "actions": [
+                "right",
+                "right",
+                "right",
+                "right",
+                "rotate-cw",
+                "hard-drop"
+              ],
+              "linesCleared": 1
+            },
+            {
+              "placementId": "Z:145,146,156,157",
+              "actions": [
+                "right",
+                "right",
+                "hard-drop"
+              ],
+              "linesCleared": 0
+            }
+          ],
+          "endReason": "piece-limit",
+          "finalState": {
+            "version": 1,
+            "board": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              353,
+              1019,
+              1022,
+              1019,
+              511,
+              765
+            ],
+            "source": {
+              "rng": 864871558,
+              "queue": [
+                "T",
+                "O"
+              ]
+            },
+            "score": 42798,
+            "lines": 75,
+            "piecesLocked": 200,
+            "phase": "playing",
+            "active": {
+              "kind": "L",
+              "rotation": 0,
+              "x": 3,
+              "y": 0
+            }
+          }
+        }
+      ],
+      "summary": {
+        "games": 1,
+        "topOuts": 0,
+        "cappedGames": 1,
+        "meanLines": 75,
+        "medianLines": 75,
+        "meanPieces": 200,
+        "meanScore": 42798,
+        "meanCandidates": 23.105,
+        "meanEnumerationMs": 1.1573106349999527,
+        "meanSelectionMs": 167.76615707499997
+      }
+    }
+  ]
+}

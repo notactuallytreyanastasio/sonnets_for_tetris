@@ -1,0 +1,8 @@
+
+# Shared live CLI and bilingual viewer, deployed from /opt/sonnets-for-tetris
+sonnetsfortetris.bobbby.online {
+	import access
+	reverse_proxy sonnets:8080 {
+		flush_interval -1
+	}
+}

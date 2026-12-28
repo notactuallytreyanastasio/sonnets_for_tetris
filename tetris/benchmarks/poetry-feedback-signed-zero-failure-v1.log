@@ -1,0 +1,25 @@
+daughter-lattice-v1 seed 2000: 240 pieces, 79 lines, 298.7 ms/selection
+daughter-lattice-v1 seed 2001: 500 pieces, 197 lines, 344.9 ms/selection
+daughter-lattice-v1 seed 2002: 500 pieces, 198 lines, 158.9 ms/selection
+daughter-lattice-v1 seed 2003: 500 pieces, 194 lines, 202.6 ms/selection
+daughter-lattice-v1 seed 2004: 500 pieces, 196 lines, 170.8 ms/selection
+Error: Benchmark failed for daughter-poetry-v1, seed 2000
+    at runBenchmark (file:///Users/bobbygrayson/code/sonnets_for_tetris/dist/tetris/benchmark.js:91:23)
+    at async file:///Users/bobbygrayson/code/sonnets_for_tetris/dist/tetris/duet-verify-cli.js:15:23 {
+  [cause]: AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + -0
+  - 0
+  
+      at auditDuetObservation (file:///Users/bobbygrayson/code/sonnets_for_tetris/dist/tetris/duet-validation.js:15:16)
+      at file:///Users/bobbygrayson/code/sonnets_for_tetris/dist/tetris/duet-verify-cli.js:19:34
+      at runBenchmark (file:///Users/bobbygrayson/code/sonnets_for_tetris/dist/tetris/benchmark.js:88:33)
+      at async file:///Users/bobbygrayson/code/sonnets_for_tetris/dist/tetris/duet-verify-cli.js:15:23 {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: -0,
+    expected: 0,
+    operator: 'strictEqual'
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "version": "occupancy-v1",
+  "originalSha256": "c5eec640fe2d67322d0d941c1519bc04d019a273829678097e3fc5f20a696142",
+  "weightsSha256": "3ab9e5bc2fac3f33669d63fdaaeed45c6104ccc891f903f49bfe0a73ac11463e",
+  "inferenceSha256": "4227405d6e21f3aaa8f99003f6d5ad4eca8a7233937f2b0d31dd586c64cfa72f",
+  "metadataSha256": "fcde5b42bdcec843b03cc4c2433e658eec12b38cb90418185f98772c1ff6b4c7",
+  "codec": "half-row-v1",
+  "readout": "log-probability-margin-v1",
+  "spec": {
+    "version": "occupancy-v1",
+    "width": 128,
+    "ballast": 1048576,
+    "embeddingNormSquared": 25,
+    "rmsEpsilon": 0.000001,
+    "tolerance": 0.001,
+    "inputCountDimension": 0,
+    "balanceDimension": 1,
+    "ballastDimension": 2,
+    "sumDimension": 3
+  },
+  "changedValues": 189954,
+  "totalValues": 638976,
+  "tensors": [
+    {
+      "name": "descriptors",
+      "values": 49152,
+      "changed": 0
+    },
+    {
+      "name": "bias",
+      "values": 49152,
+      "changed": 2
+    },
+    {
+      "name": "position.0",
+      "values": 16384,
+      "changed": 128
+    },
+    {
+      "name": "position.1",
+      "values": 16384,
+      "changed": 0
+    },
+    {
+      "name": "position.2",
+      "values": 16384,
+      "changed": 0
+    },
+    {
+      "name": "input.word",
+      "values": 49152,
+      "changed": 9344
+    },
+    {
+      "name": "input.meaning",
+      "values": 16384,
+      "changed": 16384
+    },
+    {
+      "name": "output.word",
+      "values": 49152,
+      "changed": 256
+    },
+    {
+      "name": "output.meaning",
+      "values": 16384,
+      "changed": 16384
+    },
+    {
+      "name": "layers.0.first",
+      "values": 16384,
+      "changed": 0
+    },
+    {
+      "name": "layers.0.second",
+      "values": 16384,
+      "changed": 16384
+    },
+    {
+      "name": "layers.0.heads.0.q",
+      "values": 16384,
+      "changed": 16384
+    },
+    {
+      "name": "layers.0.heads.0.k",
+      "values": 16384,
+      "changed": 16384
+    },
+    {
+      "name": "layers.0.heads.0.v",
+      "values": 16384,
+      "changed": 16384
+    },
+    {
+      "name": "layers.0.heads.0.o",
+      "values": 16384,
+      "changed": 16384
+    },
+    {
+      "name": "layers.0.heads.1.q",
+      "values": 16384,
+      "changed": 0
+    },
+    {
+      "name": "layers.0.heads.1.k",
+      "values": 16384,
+      "changed": 0
+    },
+    {
+      "name": "layers.0.heads.1.v",
+      "values": 16384,
+      "changed": 0
+    },
+    {
+      "name": "layers.0.heads.1.o",
+      "values": 16384,
+      "changed": 16384
+    },
+    {
+      "name": "layers.1.first",
+      "values": 16384,
+      "changed": 0
+    },
+    {
+      "name": "layers.1.second",
+      "values": 16384,
+      "changed": 16384
+    },
+    {
+      "name": "layers.1.heads.0.q",
+      "values": 16384,
+      "changed": 0
+    },
+    {
+      "name": "layers.1.heads.0.k",
+      "values": 16384,
+      "changed": 0
+    },
+    {
+      "name": "layers.1.heads.0.v",
+      "values": 16384,
+      "changed": 0
+    },
+    {
+      "name": "layers.1.heads.0.o",
+      "values": 16384,
+      "changed": 16384
+    },
+    {
+      "name": "layers.1.heads.1.q",
+      "values": 16384,
+      "changed": 0
+    },
+    {
+      "name": "layers.1.heads.1.k",
+      "values": 16384,
+      "changed": 0
+    },
+    {
+      "name": "layers.1.heads.1.v",
+      "values": 16384,
+      "changed": 0
+    },
+    {
+      "name": "layers.1.heads.1.o",
+      "values": 16384,
+      "changed": 16384
+    },
+    {
+      "name": "pointer.q",
+      "values": 16384,
+      "changed": 0
+    },
+    {
+      "name": "pointer.k",
+      "values": 16384,
+      "changed": 0
+    }
+  ]
+}

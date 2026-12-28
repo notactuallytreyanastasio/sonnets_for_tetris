@@ -1,0 +1,609 @@
+{
+  "version": 1,
+  "ruleset": "simple-10x20-v1",
+  "reachability": "bfs-no-clock-v1",
+  "config": {
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "pieceLimit": 200,
+    "policySeed": 0,
+    "trace": false
+  },
+  "policies": [
+    {
+      "name": "random",
+      "description": "Uniform seeded selection among unique reachable placements",
+      "games": [
+        {
+          "seed": 0,
+          "policySeed": 0,
+          "pieces": 20,
+          "lines": 0,
+          "score": 323,
+          "actions": 84,
+          "candidates": 504,
+          "enumerationMs": 27.352871999999998,
+          "selectionMs": 0.08941499999999891,
+          "elapsedMs": 27.816791999999996,
+          "trace": null,
+          "endReason": "top-out",
+          "finalState": {
+            "version": 1,
+            "board": [
+              136,
+              156,
+              204,
+              86,
+              122,
+              50,
+              50,
+              62,
+              54,
+              518,
+              846,
+              350,
+              466,
+              478,
+              984,
+              120,
+              120,
+              72,
+              24,
+              16
+            ],
+            "source": {
+              "rng": 1007906552,
+              "queue": [
+                "Z",
+                "T",
+                "J",
+                "L",
+                "O",
+                "I",
+                "S"
+              ]
+            },
+            "score": 323,
+            "lines": 0,
+            "piecesLocked": 20,
+            "phase": "game-over",
+            "active": null,
+            "reason": "blocked-spawn"
+          }
+        },
+        {
+          "seed": 1,
+          "policySeed": 1,
+          "pieces": 16,
+          "lines": 0,
+          "score": 370,
+          "actions": 73,
+          "candidates": 424,
+          "enumerationMs": 20.907749000000003,
+          "selectionMs": 0.016084000000013532,
+          "elapsedMs": 21.055417000000006,
+          "trace": null,
+          "endReason": "top-out",
+          "finalState": {
+            "version": 1,
+            "board": [
+              16,
+              48,
+              32,
+              32,
+              32,
+              112,
+              96,
+              224,
+              96,
+              64,
+              64,
+              64,
+              66,
+              195,
+              394,
+              1007,
+              380,
+              350,
+              846,
+              766
+            ],
+            "source": {
+              "rng": 2903413563,
+              "queue": [
+                "L",
+                "O",
+                "T",
+                "I"
+              ]
+            },
+            "score": 370,
+            "lines": 0,
+            "piecesLocked": 16,
+            "phase": "game-over",
+            "active": null,
+            "reason": "blocked-spawn"
+          }
+        },
+        {
+          "seed": 2,
+          "policySeed": 2,
+          "pieces": 22,
+          "lines": 0,
+          "score": 461,
+          "actions": 99,
+          "candidates": 556,
+          "enumerationMs": 16.277500999999987,
+          "selectionMs": 0.01041600000000642,
+          "elapsedMs": 16.397791999999995,
+          "trace": null,
+          "endReason": "top-out",
+          "finalState": {
+            "version": 1,
+            "board": [
+              0,
+              48,
+              52,
+              28,
+              16,
+              48,
+              60,
+              392,
+              394,
+              271,
+              350,
+              342,
+              343,
+              479,
+              847,
+              460,
+              134,
+              462,
+              510,
+              988
+            ],
+            "source": {
+              "rng": 1007906554,
+              "queue": [
+                "S",
+                "J",
+                "Z",
+                "I",
+                "L"
+              ]
+            },
+            "score": 461,
+            "lines": 0,
+            "piecesLocked": 22,
+            "phase": "game-over",
+            "active": null,
+            "reason": "blocked-spawn"
+          }
+        },
+        {
+          "seed": 3,
+          "policySeed": 3,
+          "pieces": 19,
+          "lines": 0,
+          "score": 392,
+          "actions": 66,
+          "candidates": 466,
+          "enumerationMs": 14.930708999999979,
+          "selectionMs": 0.008583000000029983,
+          "elapsedMs": 15.029916999999998,
+          "trace": null,
+          "endReason": "top-out",
+          "finalState": {
+            "version": 1,
+            "board": [
+              776,
+              792,
+              272,
+              272,
+              400,
+              144,
+              144,
+              176,
+              176,
+              176,
+              928,
+              227,
+              98,
+              114,
+              94,
+              127,
+              104,
+              207,
+              439,
+              410
+            ],
+            "source": {
+              "rng": 2903413565,
+              "queue": [
+                "Z"
+              ]
+            },
+            "score": 392,
+            "lines": 0,
+            "piecesLocked": 19,
+            "phase": "game-over",
+            "active": null,
+            "reason": "blocked-spawn"
+          }
+        },
+        {
+          "seed": 4,
+          "policySeed": 4,
+          "pieces": 27,
+          "lines": 0,
+          "score": 476,
+          "actions": 130,
+          "candidates": 573,
+          "enumerationMs": 16.513543999999953,
+          "selectionMs": 0.009456999999969185,
+          "elapsedMs": 16.6455,
+          "trace": null,
+          "endReason": "top-out",
+          "finalState": {
+            "version": 1,
+            "board": [
+              3,
+              118,
+              122,
+              126,
+              716,
+              716,
+              968,
+              620,
+              940,
+              230,
+              387,
+              499,
+              342,
+              510,
+              430,
+              230,
+              764,
+              720,
+              1014,
+              684
+            ],
+            "source": {
+              "rng": 3407366842,
+              "queue": [
+                "J",
+                "I",
+                "S",
+                "L",
+                "T",
+                "Z",
+                "O"
+              ]
+            },
+            "score": 476,
+            "lines": 0,
+            "piecesLocked": 27,
+            "phase": "game-over",
+            "active": null,
+            "reason": "blocked-spawn"
+          }
+        }
+      ],
+      "summary": {
+        "games": 5,
+        "topOuts": 5,
+        "cappedGames": 0,
+        "meanLines": 0,
+        "medianLines": 0,
+        "meanPieces": 20.8,
+        "meanScore": 404.4,
+        "meanCandidates": 24.259615384615383,
+        "meanEnumerationMs": 0.9229074519230761,
+        "meanSelectionMs": 0.0012880288461540196
+      }
+    },
+    {
+      "name": "heuristic",
+      "description": "Untuned one-piece evaluator: +8 lines -0.5 height -4 holes -0.3 bumpiness; avoid top-out",
+      "games": [
+        {
+          "seed": 0,
+          "policySeed": 0,
+          "pieces": 200,
+          "lines": 78,
+          "score": 46717,
+          "actions": 841,
+          "candidates": 4622,
+          "enumerationMs": 208.97959100000037,
+          "selectionMs": 4.608080000000143,
+          "elapsedMs": 214.68787499999996,
+          "trace": null,
+          "endReason": "piece-limit",
+          "finalState": {
+            "version": 1,
+            "board": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              4,
+              135,
+              903,
+              959
+            ],
+            "source": {
+              "rng": 864871558,
+              "queue": [
+                "T",
+                "O"
+              ]
+            },
+            "score": 46717,
+            "lines": 78,
+            "piecesLocked": 200,
+            "phase": "playing",
+            "active": {
+              "kind": "L",
+              "rotation": 0,
+              "x": 3,
+              "y": 0
+            }
+          }
+        },
+        {
+          "seed": 1,
+          "policySeed": 1,
+          "pieces": 200,
+          "lines": 78,
+          "score": 43048,
+          "actions": 826,
+          "candidates": 4642,
+          "enumerationMs": 221.41000899999977,
+          "selectionMs": 4.305829000000131,
+          "elapsedMs": 226.76745799999998,
+          "trace": null,
+          "endReason": "piece-limit",
+          "finalState": {
+            "version": 1,
+            "board": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              64,
+              64,
+              576,
+              743,
+              1007
+            ],
+            "source": {
+              "rng": 864871559,
+              "queue": [
+                "T",
+                "Z"
+              ]
+            },
+            "score": 43048,
+            "lines": 78,
+            "piecesLocked": 200,
+            "phase": "playing",
+            "active": {
+              "kind": "O",
+              "rotation": 0,
+              "x": 3,
+              "y": 0
+            }
+          }
+        },
+        {
+          "seed": 2,
+          "policySeed": 2,
+          "pieces": 200,
+          "lines": 78,
+          "score": 43902,
+          "actions": 825,
+          "candidates": 4638,
+          "enumerationMs": 218.56253999999933,
+          "selectionMs": 4.222463000000516,
+          "elapsedMs": 223.824834,
+          "trace": null,
+          "endReason": "piece-limit",
+          "finalState": {
+            "version": 1,
+            "board": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              768,
+              896,
+              1009,
+              1011
+            ],
+            "source": {
+              "rng": 864871560,
+              "queue": [
+                "L",
+                "Z"
+              ]
+            },
+            "score": 43902,
+            "lines": 78,
+            "piecesLocked": 200,
+            "phase": "playing",
+            "active": {
+              "kind": "O",
+              "rotation": 0,
+              "x": 3,
+              "y": 0
+            }
+          }
+        },
+        {
+          "seed": 3,
+          "policySeed": 3,
+          "pieces": 200,
+          "lines": 79,
+          "score": 47995,
+          "actions": 844,
+          "candidates": 4623,
+          "enumerationMs": 221.8966350000012,
+          "selectionMs": 4.219787999999653,
+          "elapsedMs": 227.16441600000007,
+          "trace": null,
+          "endReason": "piece-limit",
+          "finalState": {
+            "version": 1,
+            "board": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              513,
+              591
+            ],
+            "source": {
+              "rng": 864871561,
+              "queue": [
+                "O",
+                "L"
+              ]
+            },
+            "score": 47995,
+            "lines": 79,
+            "piecesLocked": 200,
+            "phase": "playing",
+            "active": {
+              "kind": "J",
+              "rotation": 0,
+              "x": 3,
+              "y": 0
+            }
+          }
+        },
+        {
+          "seed": 4,
+          "policySeed": 4,
+          "pieces": 200,
+          "lines": 71,
+          "score": 42312,
+          "actions": 820,
+          "candidates": 4613,
+          "enumerationMs": 179.72099799999967,
+          "selectionMs": 4.360369999999762,
+          "elapsedMs": 185.0881670000001,
+          "trace": null,
+          "endReason": "piece-limit",
+          "finalState": {
+            "version": 1,
+            "board": [
+              0,
+              0,
+              0,
+              0,
+              16,
+              20,
+              30,
+              30,
+              30,
+              46,
+              62,
+              62,
+              62,
+              126,
+              254,
+              510,
+              510,
+              511,
+              1015,
+              1007
+            ],
+            "source": {
+              "rng": 864871562,
+              "queue": [
+                "L",
+                "S"
+              ]
+            },
+            "score": 42312,
+            "lines": 71,
+            "piecesLocked": 200,
+            "phase": "playing",
+            "active": {
+              "kind": "T",
+              "rotation": 0,
+              "x": 3,
+              "y": 0
+            }
+          }
+        }
+      ],
+      "summary": {
+        "games": 5,
+        "topOuts": 0,
+        "cappedGames": 5,
+        "meanLines": 76.8,
+        "medianLines": 78,
+        "meanPieces": 200,
+        "meanScore": 44794.8,
+        "meanCandidates": 23.138,
+        "meanEnumerationMs": 1.050569773,
+        "meanSelectionMs": 0.021716530000000206
+      }
+    }
+  ]
+}

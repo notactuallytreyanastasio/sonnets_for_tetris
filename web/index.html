@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sonnets for Tetris — A live game where poetry breaks the tie</title>
+<meta name="description" content="I copied a Chinese poetry model and edited its weights to score Tetris moves without retraining. The original turns the board into a poem that breaks ties.">
+<link rel="canonical" href="https://sonnetsfortetris.bobbby.online/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="bobbby.online">
+<meta property="og:url" content="https://sonnetsfortetris.bobbby.online/">
+<meta property="og:title" content="Sonnets for Tetris — A live game where poetry breaks the tie">
+<meta property="og:description" content="I copied a Chinese poetry model and edited its weights to score Tetris moves without retraining. The original turns the board into a poem that breaks ties.">
+<meta property="og:image" content="https://sonnetsfortetris.bobbby.online/sonnets.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Sonnets for Tetris. 誰忘夢。 Who forgets their dreams? An orange T-shaped piece falls toward its outline on the board.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sonnets for Tetris — A live game where poetry breaks the tie">
+<meta name="twitter:description" content="I copied a Chinese poetry model and edited its weights to score Tetris moves without retraining. The original turns the board into a poem that breaks ties.">
+<meta name="twitter:image" content="https://sonnetsfortetris.bobbby.online/sonnets.png">
+<meta name="twitter:image:alt" content="Sonnets for Tetris. 誰忘夢。 Who forgets their dreams? An orange T-shaped piece falls toward its outline on the board.">
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:0 5vw;max-width:1500px;background:#f6f3e9;color:#252922;font:16px Georgia,serif}
+header,footer,.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+header{border-bottom:1px solid;padding:24px 0 20px}h1{font-weight:400;font-size:clamp(30px,4vw,56px);margin:0;letter-spacing:-.05em}
+i{color:#bd4127}button,summary,.meta,h2,footer{font:12px ui-monospace,monospace;letter-spacing:.06em}button,summary{cursor:pointer}button{color:inherit;border:1px solid;border-radius:20px;background:transparent;padding:8px 16px}
+button:hover{background:#252922;color:#f6f3e9}#status:before{content:"● ";color:#bd4127}
+main{display:grid;grid-template-columns:1fr min(24vw,28vh,300px) 1fr;align-items:center;gap:4vw;padding:4vh 0;min-height:70vh}
+#board{display:grid;grid-template-columns:repeat(10,1fr);aspect-ratio:1/2;gap:1px;background:#353932;padding:5px;box-shadow:0 0 0 2px #232720}
+b{background:#222620}b[data-v="#"]{background:#eee7cf}b[data-v="@"]{background:#ff6745}b[data-v="+"]{box-shadow:inset 0 0 0 1px #f47150}
+section{min-width:0;font-size:clamp(20px,2.1vw,34px);line-height:1.45;overflow-wrap:anywhere;text-wrap:pretty}
+#left{text-align:right}#zh{font-family:"Songti SC","Noto Serif CJK TC",serif;line-height:1.65}
+p{white-space:pre-line;margin:0}h2{color:#a33620;margin:0 0 20px}
+footer{border-top:1px solid;padding:18px 0}details{padding:0 0 30px}summary{text-decoration:underline;text-underline-offset:4px}
+article{max-width:660px;line-height:1.6;margin:18px 0}code{overflow-wrap:anywhere;font-size:14px}
+@media(max-width:720px){header{padding:15px 0;gap:10px}.bar{gap:10px}main{grid-template-columns:1fr 1fr;gap:22px 16px;padding:24px 0;align-items:start;min-height:0}#board{grid-area:1/1/2/3;width:min(40vw,21vh);justify-self:center}section{font-size:18px}h2{margin-bottom:10px;font-size:10px}footer{gap:10px;font-size:10px}}
+</style>
+<header><h1>Sonnets <i>for</i> Tetris</h1><div class="bar"><span class="meta" id="status">Connecting</span><button id="pause">Pause</button></div></header>
+<main>
+<section id="left"><h2>中文 / DAUGHTER</h2><p lang="zh-Hant" id="zh"></p></section>
+<div id="board" role="img" aria-label="Live game board. Orange marks the falling piece and its outline previews the landing."></div>
+<section><h2>ENGLISH / OPUS-MT</h2><p id="en"></p></section>
+</main>
+<footer><span id="stats"></span><span id="move"></span></footer>
+<details><summary>How it works &amp; terminal view</summary>
+<article>I started with Daughter, a small model that writes Chinese poetry. I kept the original intact and programmed a Tetris strategy directly into a copy’s weights. First I made it count occupied squares. Then I made it measure column heights, count holes and score possible landings. It never trained on a game.</article>
+<article>That left a job for the poet. Each turn, the game maps the ten column heights to ten Chinese characters and feeds them to the original Daughter. It writes a 28-character poem. If several moves share the best score, Daughter picks the skyline it thinks would most likely come next in the poem. That landing shapes the next verse.</article>
+<article>Orange marks the falling piece. Its outline shows where it would land if dropped straight down.</article>
+<article>Everyone watches the same game. Pause holds your view while the game continues. The English is a loose machine translation by OPUS-MT (Jörg Tiedemann and Santhosh Thottingal, CC BY 4.0), packaged by Argos Translate. It has no effect on play.</article>
+<article>Watch in an ANSI terminal at least 80 columns wide. Press Ctrl-C to exit.<br><code>curl -NsS https://sonnetsfortetris.bobbby.online/cli</code></article>
+</details>
+<script>
+const $=id=>document.getElementById(id);
+const cells=Array.from({length:200},()=>$("board").appendChild(document.createElement("b")));
+let paused=false,latest,connected=false;
+function show(){
+  $("status").textContent=paused?"Paused":connected?"Live":"Connecting";
+  if(paused||!latest)return;
+  const {board,english,chinese,pieces,score,lines,tie}=latest;
+  board.replaceAll("\n","").split("").forEach((v,i)=>cells[i].dataset.v=v);
+  $("zh").textContent=chinese.join("\n");
+  $("en").textContent=english.join("\n");
+  $("stats").textContent="PIECES "+pieces+"   /   LINES "+lines+"   /   SCORE "+score;
+  $("move").textContent=tie?"Poetry changed the move":"First maximum selected";
+}
+const stream=new EventSource("/events");
+stream.onmessage=e=>{latest=JSON.parse(e.data);connected=true;show()};
+stream.onerror=()=>{connected=false;show()};
+$("pause").onclick=()=>{paused=!paused;$("pause").textContent=paused?"Go live":"Pause";show()};
+</script>
+</html>
